@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>24 Little Christmas Surprises</title>
+  <meta name="description" content="A little surprise for you, every day!">
+  <meta name="theme-color" content="#f5c9c0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%23EBC8D0%22/><text x=%2250%22 y=%2268%22 font-size=%2260%22 text-anchor=%22middle%22 fill=%22%23B87488%22>✦</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+  <div id="fx" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="top-ribbon" aria-hidden="true"></div>
+    <div class="hero-bow" data-bow aria-hidden="true"></div>
+    <span class="hang hang-l" aria-hidden="true"><i></i></span>
+    <span class="hang hang-r" aria-hidden="true"><i></i></span>
+    <span class="hang hang-l2" aria-hidden="true"><i></i></span>
+    <span class="hang hang-r2" aria-hidden="true"><i></i></span>
+
+    <p class="kicker" data-en="Happy Christmas" data-tr="Mutlu Noeller">Happy Christmas</p>
+    <h1 id="title" data-en="24 <em>Little</em> Christmas Surprises" data-tr=" <em>Senin için küçük </em> Noel Sürprizi">24 <em>Little</em> Christmas Surprises</h1>
+    <p class="sub" data-en="A little surprise for you, every day!" data-tr="Her gün senin için küçük bir sürpriz!">A little surprise for you, every day!</p>
+
+    <div class="progress">
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" data-label-en="Opened boxes" data-label-tr="Açılan kutular"><span id="bar"></span></div>
+      <p id="status" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid" id="grid" data-label-en="Advent calendar" data-label-tr="Advent takvimi"></section>
+  </main>
+
+  <footer>
+    <span class="divider" aria-hidden="true">✦ ✧ ✦</span>
+    <p data-en='Made with <span class="heart">♥</span> just for you' data-tr='Sadece senin için <span class="heart">♥</span> ile yapıldı'>Made with <span class="heart">♥</span> just for you</p>
+    <button id="dev-open" class="dev-open" data-label-en="Developer / test mode" data-label-tr="Geliştirici / test modu" hidden>⚙</button>
+  </footer>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="backdrop" data-close></div>
+    <div class="sheet">
+      <div class="sheet-ribbon" aria-hidden="true"></div>
+      <button class="close" data-close data-label-en="Close" data-label-tr="Kapat">×</button>
+      <div class="sheet-head">
+        <span class="daybadge" id="modal-day">1</span>
+        <h2 id="modal-title"></h2>
+      </div>
+      <div class="sheet-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="dev" class="dev" hidden>
+    <h3 data-en="Developer / Test" data-tr="Geliştirici / Test">Developer / Test</h3>
+    <label class="row"><input type="checkbox" id="dev-test"> <span data-en="Unlock all boxes (test mode)" data-tr="Tüm kutuları aç (test modu)">Unlock all boxes (test mode)</span></label>
+    <label class="col"><span data-en="Start date (box 1)" data-tr="Başlangıç tarihi (1. kutu)">Start date (box 1)</span>
+      <input type="date" id="dev-start"></label>
+    <label class="col"><span data-en="Simulate today (empty = real date)" data-tr="Bugünü simüle et (boş = gerçek tarih)">Simulate today (empty = real date)</span>
+      <input type="date" id="dev-today"></label>
+    <div class="dev-actions">
+      <button class="btn small" id="dev-apply" data-en="Apply" data-tr="Uygula">Apply</button>
+      <button class="btn small ghost" id="dev-reset" data-en="Reset progress" data-tr="İlerlemeyi sıfırla">Reset progress</button>
+      <button class="btn small ghost" id="dev-close" data-en="Close" data-tr="Kapat">Close</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js?v=13"></script>
+</body>
+</html>
